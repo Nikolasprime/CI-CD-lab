@@ -101,3 +101,4 @@ async def delete_user(user_id: int):
 
         db.delete(user)
         db.commit()
+# dev branch change
