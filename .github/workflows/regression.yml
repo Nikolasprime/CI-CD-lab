@@ -23,7 +23,7 @@ jobs:
           pip install pdm
           pdm export --prod --no-hashes -o requirments.txt
           pip install -r requirments.txt
-          pip install putest httpx
+          pip install pytest httpx
 
       - name: Run regression tests
         working-directory: backend
