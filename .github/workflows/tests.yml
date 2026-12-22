@@ -26,5 +26,5 @@ jobs:
           pip install pytest httpx
 
       - name: Run all tests
-        working_directory: backend
+        working-directory: backend
         run: python -m pytest tests/
